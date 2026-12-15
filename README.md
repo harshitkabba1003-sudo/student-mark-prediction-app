@@ -2,7 +2,7 @@
 **IT Workshop Minor Project — B.Tech CSE (3rd Semester)**  
 **CGC College of Engineering, Landran**
 
-🔗 **Live Web App:** [https://student-mark-prediction-app.streamlit.app](https://student-mark-prediction-app.streamlit.app)
+🔗 **Live Web App:** [student-mark-prediction-app.streamlit](https://student-mark-prediction-app-hhh-cgc.streamlit.app/)
 
 ---
 
