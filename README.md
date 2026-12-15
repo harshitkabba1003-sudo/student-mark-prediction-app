@@ -2,6 +2,10 @@
 **IT Workshop Minor Project — B.Tech CSE (3rd Semester)**  
 **CGC College of Engineering, Landran**
 
+🔗 **Live Web App:** [Open Student Mark Prediction App](YOUR_LIVE_STREAMLIT_URL)
+
+---
+
 ### Team Members
 - **Harshit Kabba** (Roll No. 2533966)
 - **Harshit Kumar** (Roll No. 2533967)
