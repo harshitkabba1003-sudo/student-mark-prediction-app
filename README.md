@@ -1,2 +1,5 @@
-# student-mark-prediction-app
-IT Workshop Minor Project - Student Mark Prediction Web App using Python, Scikit-Learn &amp; Streamlit (CGC Landran)
+streamlit>=1.32.0
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+joblib>=1.3.0
